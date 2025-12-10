@@ -13,5 +13,9 @@ java compile:
 javac ./Main.java
 
 
+v compile:
+
+v -prod -cc clang -cflags "-march=native -O3 -flto" test.v
+
 time measuring: time ./test_cpp
 
